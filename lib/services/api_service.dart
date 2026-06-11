@@ -6,7 +6,7 @@ import '../models/jenis_catatan.dart';
 import '../models/catatan_siswa.dart';
 
 class ApiService {
-  static const String baseUrl = 'http://192.168.18.20:3000';
+  static const String baseUrl = 'http://192.168.1.17:3000';
 
   // GET - Ambil semua data siswa
   static Future<List<Siswa>> getSiswa() async {
